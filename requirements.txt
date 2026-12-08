@@ -1,0 +1,3 @@
+numpy
+scipy
+scikit-learn  # only for example.py
