@@ -2,7 +2,7 @@
 
 Official implementation of
 
-    Vansh Bansal, Tianyu Chen, James G. Scott.
+    Vansh Bansal*, Tianyu Chen*, James G. Scott (*equal contribution).
     Conformal C2ST: Turning weak classifiers into strong two-sample tests.
     ICML 2026 (PMLR 306). arXiv:2507.17026.
 

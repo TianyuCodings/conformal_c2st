@@ -3,9 +3,10 @@
 Official code for the ICML 2026 paper
 
 > **Conformal C2ST: Turning weak classifiers into strong two-sample tests**<br>
-> Vansh Bansal, Tianyu Chen, James G. Scott<br>
+> Vansh Bansal\*, Tianyu Chen\*, James G. Scott<br>
 > International Conference on Machine Learning (ICML), 2026<br>
-> [[Paper]](https://proceedings.mlr.press/v306/bansal26a.html) [[arXiv]](https://arxiv.org/abs/2507.17026)
+> [[Paper]](https://proceedings.mlr.press/v306/bansal26a.html) [[arXiv]](https://arxiv.org/abs/2507.17026)<br>
+> \*Equal contribution
 
 A classifier two-sample test (C2ST) asks whether two samples come from the same distribution by training a classifier to tell them apart and checking whether its accuracy beats chance, so its power depends on how good the classifier is. Building on Hu & Lei (2024), Conformal C2ST uses the classifier only as a score. Each sample from Q becomes a conformal p-value by ranking its score among the scores of calibration samples from P. Under H0: P = Q these p-values are exactly Uniform(0, 1) for any classifier; under the alternative they concentrate near 0. Only the ranking of the scores matters, so even weak or poorly calibrated classifiers give powerful tests.
 
